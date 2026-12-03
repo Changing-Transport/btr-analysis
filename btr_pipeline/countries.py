@@ -15,6 +15,7 @@ TRACKER_COUNTRY_NAMES = {
     "Czechia": "Czech Republic",
     "Côte d Ivoire": "Côte D'Ivoire",
     "Guinea-Bissau": "Guinea Bissau",
+    "North Macedonia": "Republic of North Macedonia",
     "Holy See": "Vatican",
     "Lao PDR": "Lao People’s Democratic Republic",
     "Venezuela": "Venezuela, Bolivarian Republic of",

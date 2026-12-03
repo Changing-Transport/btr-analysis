@@ -192,6 +192,9 @@ def _is_table5(name: str) -> bool:
     # Armenia uses "CTF-Five" for Table 5
     if n in ("ctf-five", "ctffive"):
         return True
+    # India uses "CTF5" (sheets named CTF1 ... CTF11)
+    if re.fullmatch(r"ctf-?5(\D.*)?", n):
+        return True
     return False
 
 

@@ -48,6 +48,10 @@ The core is the `btr_pipeline` package with a single CLI entry point:
 # One-time batch extraction of all cached BTR files
 python pipeline.py batch
 
+# Load only countries that are not in the database yet (new reports on the UNFCCC page);
+# existing reports, their candidates and review work stay untouched
+python pipeline.py batch --new-only
+
 # Reproducible single-document ingestion (e.g. when a new BTR is published)
 python pipeline.py ingest --file data/downloaded_xlsx/Chile.xlsx [--country Chile] [--doc-type BTR1] [--url ...]
 

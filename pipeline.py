@@ -40,7 +40,6 @@ import sys
 from btr_pipeline import db as dbmod
 from btr_pipeline.countries import to_tracker_name
 from btr_pipeline.env import load_env_file
-from btr_pipeline.extract import extract_measures
 
 DEFAULT_DB = dbmod.DEFAULT_DB
 WORKING_DB = os.path.join("data", "btr_analysis.local.db")
@@ -111,6 +110,10 @@ def ingest_one(
     has a 'skipped' key explaining why nothing was written (pass force=True to
     overwrite and discard that review work).
     """
+    # Loaded here, not at the top: it needs openpyxl, which the decision
+    # sharing commands (and the review app) do not.
+    from btr_pipeline.extract import extract_measures
+
     res = extract_measures(xlsx_path, country)
     if res["error"]:
         return res
@@ -160,11 +163,20 @@ def cmd_batch(args) -> None:
     totals = {"sector_label": 0, "content_match": 0, "sector_specific_file": 0}
     errors: list[str] = []
     skipped: list[str] = []
+    new_docs: list[str] = []
+    already = 0
 
     for i, fname in enumerate(files, 1):
         path = os.path.join(args.cache, fname)
         country = country_from_filename(fname)
         stem = fname[:-len(".xlsx")]
+
+        if args.new_only and conn.execute(
+            "SELECT 1 FROM documents WHERE country = ? AND doc_type = ?",
+            (country, "BTR1"),
+        ).fetchone():
+            already += 1
+            continue
 
         res = ingest_one(conn, path, country, doc_url=doc_urls.get(stem),
                          force=args.force)
@@ -188,8 +200,13 @@ def cmd_batch(args) -> None:
 
         detail = ", ".join(f"{k}={v}" for k, v in counts.items()) or "no transport content"
         log(f"  [{i:3d}/{len(files)}] OK   {fname}  ({detail})")
+        new_docs.append(country)
 
     conn.close()
+
+    if args.new_only:
+        log(f"\n{already} countries were already in the database and were left untouched.")
+        log(f"Newly loaded: {', '.join(new_docs) if new_docs else 'none'}")
 
     log(f"\nDone. Measures by relevance source:")
     for k, v in totals.items():
@@ -580,6 +597,9 @@ def main() -> None:
     p_batch.add_argument("--cache", default=DEFAULT_CACHE, help="Cache directory")
     p_batch.add_argument("--force", action="store_true",
                          help="Overwrite documents that carry analyst review work")
+    p_batch.add_argument("--new-only", action="store_true",
+                         help="Only load countries that are not in the database yet "
+                              "(leaves existing reports and their candidates untouched)")
     p_batch.set_defaults(func=cmd_batch)
 
     p_ingest = sub.add_parser("ingest", help="Ingest a single xlsx file")

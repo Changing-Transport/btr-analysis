@@ -174,7 +174,8 @@ def is_table5(name: str) -> bool:
     for prefix in ("table5", "tableau5", "tabela5", "tabla5"):
         if n == prefix or n.startswith(prefix):
             return True
-    return n in ("ctf-five", "ctffive")
+    # Armenia: "CTF-Five"; India: "CTF5" (sheets named CTF1 ... CTF11)
+    return n in ("ctf-five", "ctffive") or re.fullmatch(r"ctf-?5(\D.*)?", n) is not None
 
 
 def identify_header_row(rows: list[list]) -> tuple[int, list]:

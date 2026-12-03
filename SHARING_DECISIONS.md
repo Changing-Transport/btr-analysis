@@ -91,6 +91,14 @@ file, this always works.
 **Not using git?** Send your file from the `decisions` folder to the admin, who
 adds it for you.
 
+## If a command shows an error
+
+| Message | What to do |
+|---|---|
+| `No module named 'openpyxl'` | Your copy of the project is older than 25 November. Run `git pull` and try again. Or install it once: `pip install openpyxl` |
+| `No module named 'flask'` | The project's Python environment is not active. Activate it as described in `TESTING.md` |
+| `No decisions by 'XY'` | Check the spelling of your name: it must match what you typed in the app, including upper and lower case |
+
 ## What is shared and what is not
 
 Shared:
@@ -134,6 +142,21 @@ before it can be matched. The import tells you when this happens. Creating
 candidates needs Azure OpenAI access: tell the admin, who runs the matching
 step and shares the updated data.
 
+## When new reports have been added
+
+When new countries' reports are loaded (the admin announces this), the shared
+data changes, and your copy has to be renewed once. Your decisions are safe in
+your file, so nothing is lost if you follow this order:
+
+1. Save and share your decisions (steps 4 and 5 above). **Do this first.**
+2. Get the new data: `git pull`
+3. Delete your old copy of the data: `Remove-Item data\btr_analysis.local.db*`
+4. Start the app once (`python run_review_app.py`) and stop it again. This
+   creates a fresh copy that includes the new reports.
+5. Bring everyone's decisions back in: `python pipeline.py import-decisions`
+
+The new reports' measures appear in the app's queues as usual.
+
 ## Starting fresh on a new computer
 
 1. Get the project (`git clone ...`) and install it as described in
@@ -146,7 +169,8 @@ step and shares the updated data.
 
 The old way of copying `btr_analysis.local.db` over `btr_analysis.db` and
 pushing it would overwrite everyone else's work. Please share only your file
-in the `decisions` folder. The admin takes care of the shared database itself.
+in the `decisions` folder. The admin takes care of the shared database itself,
+for example when new reports are added.
 
 ## When the online version is ready
 
