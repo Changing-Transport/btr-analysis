@@ -1,0 +1,622 @@
+{
+ "format": "btr-decisions/1",
+ "exported_at": "2026-11-25T11:33:49+00:00",
+ "reviewer": "NB",
+ "counts": {
+  "relevance": 3,
+  "matches": 12,
+  "edits": 0
+ },
+ "relevance": [
+  {
+   "measure": {
+    "country": "Argentina",
+    "doc_type": "BTR1",
+    "row": 12
+   },
+   "measure_name": "e    Parties should identify actions, policies and measures that influence GHG emissions from international transport (para. 88 of the MPGs).",
+   "decision": "rejected",
+   "by": "NB",
+   "at": "2026-11-25T09:21:50+00:00",
+   "note": null
+  },
+  {
+   "measure": {
+    "country": "Brazil",
+    "doc_type": "BTR1",
+    "row": 19
+   },
+   "measure_name": "e    Parties should identify actions, policies and measures that influence GHG emissions from international transport (para. 88 of the MPGs).",
+   "decision": "rejected",
+   "by": "NB",
+   "at": "2026-11-25T09:30:10+00:00",
+   "note": null
+  },
+  {
+   "measure": {
+    "country": "Brazil",
+    "doc_type": "BTR1",
+    "row": 23
+   },
+   "measure_name": "i    Parties shall, to the extent possible, provide information on sector(s) affected: energy, transport, industrial processes and product use, agriculture, LULUCF, waste management or other (paras. 81 and 82(f) of the MPGs).",
+   "decision": "rejected",
+   "by": "NB",
+   "at": "2026-11-25T09:31:05+00:00",
+   "note": null
+  }
+ ],
+ "matches": [
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 15
+   },
+   "measure_name": "Future Made in Australia – National Interest Framework",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:39:52+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "The Australian Government is tackling these issues through the forthcoming Future Fuels Strategy and a range of Government investments (Box 3.3). It will also develop a new ERF method to further incentivise the rollout of low emissions transport infrastructure. States and territories are also making substantial investments towards recharging networks.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:39:52+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Economic conditions for sustainable transport",
+      "instrument": "General economic instruments",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "68"
+     }
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "A key priority for the Government is the introduction of a light vehicle fuel efficiency standard. Because Australia is one of the few developed nations in the world without a fuel efficiency standard, Australian consumers are missing out on the ability to choose more efficient, low‑ and zero‑emissions vehicles – such as battery electric or hydrogen fuel cell electric vehicles – powered by renewable energy.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:39:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia is also helping the heavy vehicle fleet to reduce emissions. The $24.5 million Freight Energy Productivity Program will increase the use of new truck technology and improve knowledge sharing for heavy vehicle freight operators.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:39:52+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 30
+   },
+   "measure_name": "National Battery Strategy",
+   "outcome": "btr_only",
+   "by": "NB",
+   "at": "2026-11-25T09:41:03+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "Australia’s first National Electric Vehicle Strategy, to reduce emissions and accelerate\nthe uptake of electric vehicles,",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:41:03+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The Australian Government released its first National Electric Vehicle Strategy in April 2023 which outlines plans to increase the supply of affordable and accessible EVs and establish the resources, systems and infrastructure to encourage rapid EV uptake.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:41:03+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The National Electric Vehicle Strategy, released in April 2023, aims to increase the supply of affordable EVs, establish the systems and infrastructure needed to support rapid EV uptake, and encourage increased demand. Under the NEVS, a national mapping tool will be developed to support optimal investment and deployment of, EV charging infrastructure. The NEVS will help to cut Australia’s emissions and will see opportunities created in domestic manufacturing and recycling.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:41:03+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 34
+   },
+   "measure_name": "Regional Hydrogen Hubs Program",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:42:30+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "Clean hydrogen will help decarbonise Australia’s industry, transport and mining sectors. It can be used across a range of applications including:  to power vehicles.\nBoth CEFC and ARENA have invested in projects demonstrating hydrogen use in heavy transport.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:42:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Hydrogen support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "49"
+     }
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The Australian Government is tackling these issues through the forthcoming Future Fuels Strategy and a range of Government investments (Box 3.3). It will also develop a new ERF method to further incentivise the rollout of low emissions transport infrastructure. States and territories are also making substantial investments towards recharging networks.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:42:30+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia is also helping the heavy vehicle fleet to reduce emissions. The $24.5 million Freight Energy Productivity Program will increase the use of new truck technology and improve knowledge sharing for heavy vehicle freight operators.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:42:30+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 58
+   },
+   "measure_name": "Sustainable Household Scheme",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:43:53+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "Mitigation measures such as improved household energy efficiency, electrification, renewable energy, and clean and active transport, can deliver significant direct and indirect health and wellbeing benefits to Australians.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:43:53+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Promote active mobility",
+      "instrument": "General active mobility",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "16"
+     }
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The Government will report annually on progress against outcomes of the NEVS, including the progress of the rollout of EV charging infrastructure, in line with the Climate Change Authority’s advice. The $500 million Driving the Nations Fund will roll out EV charging and hydrogen refuelling infrastructure and support investment in EV fleets.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:43:53+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "A key priority for the Government is the introduction of a light vehicle fuel efficiency standard. Because Australia is one of the few developed nations in the world without a fuel efficiency standard, Australian consumers are missing out on the ability to choose more efficient, low‑ and zero‑emissions vehicles – such as battery electric or hydrogen fuel cell electric vehicles – powered by renewable energy.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:43:53+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 60
+   },
+   "measure_name": "Big Canberra Battery",
+   "outcome": "btr_only",
+   "by": "NB",
+   "at": "2026-11-25T09:44:33+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "McKinsey analysis found electric vehicles could reduce emissions by up to 80 Mt CO₂-e across the economy between 2019 and 2050, contributing around 15% of Australia’s overall 2050 abatement task.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:44:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The Australian Government released its first National Electric Vehicle Strategy in April 2023 which outlines plans to increase the supply of affordable and accessible EVs and establish the resources, systems and infrastructure to encourage rapid EV uptake.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:44:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The National Electric Vehicle Strategy, released in April 2023, aims to increase the supply of affordable EVs, establish the systems and infrastructure needed to support rapid EV uptake, and encourage increased demand. Under the NEVS, a national mapping tool will be developed to support optimal investment and deployment of, EV charging infrastructure. The NEVS will help to cut Australia’s emissions and will see opportunities created in domestic manufacturing and recycling.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:44:33+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 91
+   },
+   "measure_name": "Climate Action Plan 2030",
+   "outcome": "btr_only",
+   "by": "NB",
+   "at": "2026-11-25T09:45:01+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "To address transport sector emissions, the Transport and Infrastructure Net Zero Roadmap and Action Plan will identify pathways to net zero by 2050 across all modes, including light and heavy vehicles, rail, maritime and aviation. It will also explore how to enable low emission transport infrastructure and the movement of people and freight.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:45:01+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "the Maritime Emissions Reduction National Action Plan will help to guide the decarbonisation of our domestic maritime sector and clarify Australia’s role in reducing international shipping emissions. It is expected to be finalised in 2024",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:45:01+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia is also working to decarbonise ocean-based industries through our Maritime Emissions Reduction National Action Plan, which will facilitate Australia’s pathway to decarbonise shipping and the broader maritime sector.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:45:01+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 102
+   },
+   "measure_name": "Zero Emission Bus Program",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:46:21+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "To address transport sector emissions, the Transport and Infrastructure Net Zero Roadmap and Action Plan will identify pathways to net zero by 2050 across all modes, including light and heavy vehicles, rail, maritime and aviation. It will also explore how to enable low emission transport infrastructure and the movement of people and freight.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:46:21+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia’s first National Electric Vehicle Strategy, to reduce emissions and accelerate\nthe uptake of electric vehicles,",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:46:21+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia is reducing its emissions from road transport through action to accelerate the uptake of low-emission vehicles including electric vehicles(EVs) – which have grown from 0.8% of new light vehicle sales in 2020 to 10% in 2025.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:46:21+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "29"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Australia",
+    "doc_type": "BTR1",
+    "row": 103
+   },
+   "measure_name": "Queensland Train Manufacturing program",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:48:08+00:00",
+   "candidates": [
+    {
+     "quote_country": "Australia",
+     "quote": "several rail strategies and projects to promote low emissions technology and infrastructure, including the National Rail Manufacturing Plan and high‑speed rail.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:48:08+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Improve infrastructure",
+      "instrument": "Infrastructure improvements",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "35"
+     }
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "Australia is also helping the heavy vehicle fleet to reduce emissions. The $24.5 million Freight Energy Productivity Program will increase the use of new truck technology and improve knowledge sharing for heavy vehicle freight operators.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:48:08+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Australia",
+     "quote": "The Australian Government is tackling these issues through the forthcoming Future Fuels Strategy and a range of Government investments (Box 3.3). It will also develop a new ERF method to further incentivise the rollout of low emissions transport infrastructure. States and territories are also making substantial investments towards recharging networks.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:48:08+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Brazil",
+    "doc_type": "BTR1",
+    "row": 13
+   },
+   "measure_name": "National Program for the Rationalization of the Use of Oil Derivatives and Natural Gas - Conpet Seal",
+   "outcome": "btr_only",
+   "by": "NB",
+   "at": "2026-11-25T09:29:04+00:00",
+   "candidates": [
+    {
+     "quote_country": "Brazil",
+     "quote": "In this sense, it is worth highlighting the main legal and regulatory frameworks recently established by Brazil:\n- the approval of the Fuel for the Future Law (Law No. 14.993, of October 8, 2024), which provides for the promotion of sustainable low-carbon mobility and the capture and geological storage of carbon dioxide; establishes the National Program for Sustainable Aviation Fuel (ProBioQAV), the National Green Diesel Program (PNDV) and the National Program for Decarbonization of Producers and Importers of Natural Gas and Incentives for Biomethane.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:29:04+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Brazil",
+     "quote": "The instruments of the ETP aimed at promoting the implementation of the Climate Plan include: (…)\n- Climate Fund: created by Law No. 12,114/2009, the Climate Fund was reformulated in 2023 to expand new lines of financing aimed at accelerating renewable energy, promoting sustainable urban mobility, encouraging energy efficiency in strategic sectors, developing clean technologies and protecting biodiversity.\n- Brazil Platform for Climate Investments and Ecological Transformation (BIP): an initiative coordinated by the Ministry of Finance in partnership with the BNDES and other ministries, BIP aims to boost the financing of projects linked to the country’s ecological transformation. BIP is structured around three key sectors: (i) Natural Climate Solutions; (ii) Industry and Mobility; and (iii) Energy.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:29:04+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Brazil",
+     "quote": "Production of biofuels for transport (Renovabio Program)",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:29:04+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Mexico",
+    "doc_type": "BTR1",
+    "row": 19
+   },
+   "measure_name": "Electromovilidad",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:33:55+00:00",
+   "candidates": [
+    {
+     "quote_country": "Mexico",
+     "quote": "1.1.1. Retirar y sustituir progresivamente la flota de autobuses y camiones que operan con combustibles fósiles (diésel, gasolina, gas licuado de petróleo y gas) por unidades eléctricas, con tecnología biodiesel, diésel EURO-VI o superior, que cuenten con monitoreo de emisiones, para prevenir emisiones precursoras de ozono troposférico.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:33:55+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "48"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "1.7.2. Sustituir progresivamente la flota de vehículos de carga ligera por unidades eléctricas e híbridas.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:33:55+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "50"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "Elaborar y publicar la Estrategia Nacional de Movilidad Eléctrica para impulsar y posicionar a nivel nacional la movilidad eléctrica como una alternativa viable y sostenible, con el fin de promover la mitigación de GEI y carbono negro en el sector transporte.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:33:55+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "109"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Mexico",
+    "doc_type": "BTR1",
+    "row": 20
+   },
+   "measure_name": "Programa de transporte limpio",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:35:00+00:00",
+   "candidates": [
+    {
+     "quote_country": "Mexico",
+     "quote": "el fomento de programas de transporte limpio",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:35:00+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General alternative fuels measures",
+      "doc_type": "NDC",
+      "version": "NDC 2.1",
+      "page": "11"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "1.8.2. Ampliar el Programa Transporte Limpio.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:35:00+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Education and behavioral change",
+      "instrument": "Ecodriving",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "50"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "1.1.1. Retirar y sustituir progresivamente la flota de autobuses y camiones que operan con combustibles fósiles (diésel, gasolina, gas licuado de petróleo y gas) por unidades eléctricas, con tecnología biodiesel, diésel EURO-VI o superior, que cuenten con monitoreo de emisiones, para prevenir emisiones precursoras de ozono troposférico.",
+     "verdict": "rejected",
+     "by": "NB",
+     "at": "2026-11-25T09:35:00+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Mexico",
+    "doc_type": "BTR1",
+    "row": 21
+   },
+   "measure_name": "Programas de introducción de vehículos de transporte público de bajo carbono.",
+   "outcome": "matched",
+   "by": "NB",
+   "at": "2026-11-25T09:36:10+00:00",
+   "candidates": [
+    {
+     "quote_country": "Mexico",
+     "quote": "1.1.1. Retirar y sustituir progresivamente la flota de autobuses y camiones que operan con combustibles fósiles (diésel, gasolina, gas licuado de petróleo y gas) por unidades eléctricas, con tecnología biodiesel, diésel EURO-VI o superior, que cuenten con monitoreo de emisiones, para prevenir emisiones precursoras de ozono troposférico.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:36:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "48"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "1.1. Promover la sustitución de la flota de autobuses de pasajeros y camiones de carga hacia unidades de bajas emisiones.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:36:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "48"
+     }
+    },
+    {
+     "quote_country": "Mexico",
+     "quote": "1.1.2. Implementar programas que faciliten la coordinación y colaboración entre el gobierno federal y los gobiernos estatales y municipales para introducir vehículos eléctricos de transporte público con alto contenido de fabricación nacional en su \ncadena de valor.",
+     "verdict": "confirmed",
+     "by": "NB",
+     "at": "2026-11-25T09:36:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "48/49"
+     }
+    }
+   ]
+  }
+ ],
+ "edits": []
+}

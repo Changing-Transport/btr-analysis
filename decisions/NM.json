@@ -1,0 +1,3413 @@
+{
+ "format": "btr-decisions/1",
+ "exported_at": "2026-12-02T06:22:13+00:00",
+ "reviewer": "NM",
+ "counts": {
+  "relevance": 1,
+  "matches": 71,
+  "edits": 0
+ },
+ "relevance": [
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 24
+   },
+   "measure_name": "Natural Gas Fuel Switch Programmes",
+   "decision": "rejected",
+   "by": "NM",
+   "at": "2026-11-25T09:56:15+00:00",
+   "note": "revoked, no relevance for transport"
+  }
+ ],
+ "matches": [
+  {
+   "measure": {
+    "country": "China",
+    "doc_type": "BTR1",
+    "row": 7
+   },
+   "measure_name": "Hong Kong's Climate Action Plan 2050",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:20:06+00:00",
+   "candidates": [
+    {
+     "quote_country": "China",
+     "quote": "The Hong Kong Airport Authority, together with major aviation-related business partners, has committed to achieving net-zero carbon emissions by the end of 2050 and has formulated a carbon management action plan, including the electrification of vehicles in airport restricted areas, the increase of electric vehicle charging stations, and the trial use of hydrogen energy.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:06+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "The Hong Kong SAR Government's inter-departmental working group on hydrogen energy is promoting the local application of hydrogen energy through pilot projects. As of October 2025, applications for 28 hydrogen energy pilot projects have been approved in principle, including hydrogen buses, hydrogen street washing vehicles, and the first public hydrogen refueling station. In mid-2024, the Hong Kong Special Administrative Region (HKSAR) Government announced the \"Hong Kong Hydrogen Energy Development Strategy,\" proposing four major strategies: \"improving regulations,\" \"establishing standards,\" \"aligning with the market,\" and \"prudently advancing.\" This aims to create a favorable environment for local hydrogen energy development in a stable and orderly manner, while also expanding cooperation between Hong Kong and the Guangdong-Hong Kong-Macao Greater Bay Area, and even globally, integrating Hong Kong into the overall national development strategy and developing new productive forces.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:06+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "As the first port in Asia to mandate the switching of ocean-going vessels to low-sulfur fuel, Hong Kong is working with the Mainland to reduce ship pollutant emissions, including jointly implementing a ship emission control area in the Pearl River Delta waters with the Guangdong Provincial Government. The \"Green Marine Fuel Bunkering Action Plan\" was announced in 2024, aiming to develop Hong Kong into a high-quality green marine fuel bunkering center.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:06+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "China",
+    "doc_type": "BTR1",
+    "row": 16
+   },
+   "measure_name": "Hong Kong Roadmap on Popularization of Electric Vehicles",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:20:38+00:00",
+   "candidates": [
+    {
+     "quote_country": "China",
+     "quote": "The Hong Kong Airport Authority, together with major aviation-related business partners, has committed to achieving net-zero carbon emissions by the end of 2050 and has formulated a carbon management action plan, including the electrification of vehicles in airport restricted areas, the increase of electric vehicle charging stations, and the trial use of hydrogen energy.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:38+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "The Hong Kong SAR Government's inter-departmental working group on hydrogen energy is promoting the local application of hydrogen energy through pilot projects. As of October 2025, applications for 28 hydrogen energy pilot projects have been approved in principle, including hydrogen buses, hydrogen street washing vehicles, and the first public hydrogen refueling station. In mid-2024, the Hong Kong Special Administrative Region (HKSAR) Government announced the \"Hong Kong Hydrogen Energy Development Strategy,\" proposing four major strategies: \"improving regulations,\" \"establishing standards,\" \"aligning with the market,\" and \"prudently advancing.\" This aims to create a favorable environment for local hydrogen energy development in a stable and orderly manner, while also expanding cooperation between Hong Kong and the Guangdong-Hong Kong-Macao Greater Bay Area, and even globally, integrating Hong Kong into the overall national development strategy and developing new productive forces.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:38+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "Macao: Formulate the \"Macao Electric Vehicle Promotion Plan,\" study the year for ceasing new registrations of various types of fuel vehicles, and launch the \"Subsidy Plan for Eliminating Old Motorcycles and Replacing Them with New Electric Motorcycles.\"",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:38+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "China",
+    "doc_type": "BTR1",
+    "row": 26
+   },
+   "measure_name": "e    Parties should identify actions, policies and measures that influence GHG emissions from international transport (para. 88 of the MPGs).",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:20:56+00:00",
+   "candidates": [
+    {
+     "quote_country": "China",
+     "quote": "Support free trade zones in taking the lead in promoting carbon peaking and carbon neutrality, and support qualified free trade zones and free trade ports in establishing voluntary mechanisms to improve environmental performance.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:56+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "Accelerate the development, promotion and application of key energy-saving and low-carbon technologies and products in the transportation sector.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:56+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "promote clean energy development in shipping and aviation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:20:56+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "China",
+    "doc_type": "BTR1",
+    "row": 30
+   },
+   "measure_name": "i    Parties shall, to the extent possible, provide information on sector(s) affected: energy, transport, industrial processes and product use, agriculture, LULUCF, waste management or other (paras. 81 and 82(f) of the MPGs).",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:21:15+00:00",
+   "candidates": [
+    {
+     "quote_country": "China",
+     "quote": "promote clean energy development in shipping and aviation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:21:15+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "energy efficiency labeling system for transport equipment will be improved,",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:21:15+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "China",
+     "quote": "Support free trade zones in taking the lead in promoting carbon peaking and carbon neutrality, and support qualified free trade zones and free trade ports in establishing voluntary mechanisms to improve environmental performance.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:21:15+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 12
+   },
+   "measure_name": "Electric Vehicle",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:21:58+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Electric vehicles",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:21:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "43"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:21:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "43"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:21:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "65"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 15
+   },
+   "measure_name": "Performance Based Navigation (PBN)",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:22:06+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:06+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:06+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Compressed Natural Gas consumption (CNG fuelling station)",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:06+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 16
+   },
+   "measure_name": "Utilization of Light Emitting Diode (LED) for Runway Lights and Airport Navigation Signboard",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:22:23+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:23+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:23+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:23+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 17
+   },
+   "measure_name": "Shore Connection",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:22:34+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:34+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:34+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Use of low-carbon fuels",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:34+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 18
+   },
+   "measure_name": "Completion of systems and procedures for the operation and maintenance of aircraft passengers",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:22:44+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:44+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:44+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:44+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 19
+   },
+   "measure_name": "Doubleline railway",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:22:58+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Many cities are connected by inter-city trains especially in Java. Existing plan shows that 3,200 km of train tracks will be built to serve transport in Sumatra, Java, Kalimantan, and Sulawesi.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:22:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Improve infrastructure",
+      "instrument": "Expansion of infrastructure",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "59"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:58+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:22:58+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 20
+   },
+   "measure_name": "Airport Railways Lines",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:23:31+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Many cities are connected by inter-city trains especially in Java. Existing plan shows that 3,200 km of train tracks will be built to serve transport in Sumatra, Java, Kalimantan, and Sulawesi.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:23:31+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Improve infrastructure",
+      "instrument": "Expansion of infrastructure",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "59"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:23:31+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "65"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:23:31+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 21
+   },
+   "measure_name": "Urban railway system",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:23:52+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Many cities are connected by inter-city trains especially in Java. Existing plan shows that 3,200 km of train tracks will be built to serve transport in Sumatra, Java, Kalimantan, and Sulawesi.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:23:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:23:52+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "65"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Transport distance of non-constrained transport (leisure, social or family visits) in metropolitan is around 10 km. Travel distance of constrained transport (home-to-work/school) is around 40 km (in Jakarta).",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:23:52+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 22
+   },
+   "measure_name": "Bus Rapid Transit",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:24:17+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:24:17+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "65"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:17+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Mass public transportation",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:24:17+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "43"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 23
+   },
+   "measure_name": "Area Traffic Control System/ATCS",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:24:30+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:30+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:30+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Mass public transportation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:30+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 24
+   },
+   "measure_name": "Long Distance Ferry",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:24:38+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:38+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:38+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:38+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 25
+   },
+   "measure_name": "Modernization of ships and ship technology for pioneer ship",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:24:49+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:49+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:49+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Use of low-carbon fuels",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:49+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 26
+   },
+   "measure_name": "Modernization of seaport",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:24:58+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:58+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:58+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:24:58+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 27
+   },
+   "measure_name": "Modernisation of aircraft",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:25:09+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:09+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Use of low-carbon fuels",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:09+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:09+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 41
+   },
+   "measure_name": "Implementation of new and renewable energy technologies",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:25:17+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:17+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop renewable energy (hydro, geothermal, solar PV and wind, including capacity development to produce solar PV and batteries) in power, transport and industry, which will consequently reduce coal for power.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:17+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:25:17+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 43
+   },
+   "measure_name": "Mandatory of Biodiesel Utilization",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:25:54+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:25:54+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Indonesia has stipulated a national mandatory biodiesel policy of B20 ( a fuel blend containing 20% biodiesel and 80% petroleum diesel ) and enhance it to B30 in 2020.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:25:54+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "17"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector:\nThe main feedstock for the biofuel production will be palm oil",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:25:54+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "NDC",
+      "version": "NDC 2.1",
+      "page": "25"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 45
+   },
+   "measure_name": "Utilization of Solar Cell for Airport Lighting",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:26:01+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:01+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:01+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:01+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 46
+   },
+   "measure_name": "Solar Cell for Public Street Lights",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:26:07+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop more efficient transport system (promote mass public transport), electrification of vehicles and other equipment at end-users (residential and commercial) with decarbonized electricity",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:07+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Develop renewable energy (hydro, geothermal, solar PV and wind, including capacity development to produce solar PV and batteries) in power, transport and industry, which will consequently reduce coal for power.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:07+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:07+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 47
+   },
+   "measure_name": "Solar Cell Shipment Navigation System",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:26:12+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:12+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:12+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Use of low-carbon fuels",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:12+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 48
+   },
+   "measure_name": "Solar Cell Shipment Navigation System",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:26:21+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Renewable energy in transport infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:21+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:21+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Energy efficiency: energy management, energy efficiency in transport facilities and infrastructure",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:26:21+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Indonesia",
+    "doc_type": "BTR1",
+    "row": 55
+   },
+   "measure_name": "Fuel switching of fossil fuel in transport",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:26:35+00:00",
+   "candidates": [
+    {
+     "quote_country": "Indonesia",
+     "quote": "Oil Fuel Switching (from RON 88 to Higher RON)",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:26:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "Fuel quality improvements",
+      "doc_type": "NDC",
+      "version": "NDC 2.1",
+      "page": "24"
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Implementation of biofuel in transportation sector",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:26:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Indonesia",
+     "quote": "Use of low-carbon fuels",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:26:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General alternative fuels measures",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "43"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 38
+   },
+   "measure_name": "Promotion of the intro. of facilities and equipment with high energy-saving performance (horticulture, agriculture & fishery)_3",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:27:16+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "accelerated promotion of energy saving ships",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:27:16+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "Ship efficiency improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "the Government will promote […] the improvement of ship operation, utilizing innovative energy-saving technologies and digital technologies, including LNG-fueled ships and ships with hydrogen fuel systems or battery propulsion systems.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:27:16+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "comprehensive measures for eco -friendly ship transport",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:27:16+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "General shipping improvement",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 57
+   },
+   "measure_name": "Initiatives in waste treatment_5",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:27:58+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:27:58+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:27:58+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "With regards to long-distance transportation methods such as railways, ships and aviation, the Government will facilitate the introduction of energy-efficient vehicles through weight reduction and high insulation, the operational efficiency using IoT technology and satellites and CO2 emission reductions at related facilities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:27:58+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 66
+   },
+   "measure_name": "Diffusion of next-generation vehicles, improvement of fuel efficiency, etc.",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:28:27+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Improvement of fuel efficiency, promotion of next-generation automobiles, and other measures in transport sector (e.g. traffic flow improvement)",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:28:27+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Improvement of fuel efficiency",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:28:27+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "Vehicle efficiency standards",
+      "doc_type": "NDC",
+      "version": "NDC 2.0",
+      "page": "17"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the transport sector, decarbonization will be promoted through the expanded introduction of EVs and fuel cell vehicles (FCVs), along with the use of synthetic fuels that utilize CO2.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:28:27+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "15"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 69
+   },
+   "measure_name": "Promotion of Intelligent Transport Systems (ITS) (centralized control of traffic lights)",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:28:54+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of Intelligent Transport Systems ITS (e.g. centralized control of traffic signals)",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:28:54+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Digital solutions",
+      "instrument": "Intelligent transport systems",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Improvement of fuel efficiency, promotion of next-generation automobiles, and other measures in transport sector (e.g. traffic flow improvement)",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:28:54+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:28:54+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 72
+   },
+   "measure_name": "Promotion of autonomous driving",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:29:35+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of automatic driving, eco -driving and car sharing",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:29:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Digital solutions",
+      "instrument": "Measures supporting autonomous vehicles",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of open innovation (structural changes such as electrified and autonomous driving)\nPromotion of next-generation automobiles",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:29:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Digital solutions",
+      "instrument": "Measures supporting autonomous vehicles",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "46"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": ", enhancement of efficient logistics networks using technology like automated driving",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:29:35+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Digital solutions",
+      "instrument": "Measures supporting autonomous vehicles",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "39"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 73
+   },
+   "measure_name": "Greening of the vehicle transportation business by promoting the use of environmentally friendly vehicles etc.",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:30:26+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:30:26+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:30:26+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the transport sector, decarbonization will be promoted through the expanded introduction of EVs and fuel cell vehicles (FCVs), along with the use of synthetic fuels that utilize CO2.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:30:26+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 74
+   },
+   "measure_name": "Promotion of the use of public transportation",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:31:01+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:31:01+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Education and behavioral change",
+      "instrument": "General education and behavior change",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "54"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of public transport",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:31:01+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In cooperation with urban development, it is necessary to promote the use of transportation systems with low CO2 emissions, such as LRT (Light Rail Transit 23 ), BRT (Bus Rail Transit 24 ), EV and FCV.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:31:01+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 75
+   },
+   "measure_name": "Promotion of the use of public transportation_2",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:31:47+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of public transport",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:31:47+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "the Government will promote incorporating the consideration of environmental load reduction into regional public transportation plans based on the revised Regional Public Transportation Revitalization and Reconstruction Law (enacted in November 2020)",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:31:47+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Enhance comprehensive transport planning",
+      "instrument": "General transport and land use planning",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "37"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "It is also necessary to improve the convenience of public transportation services by [...] promoting the Compact Plus Network, and providing seamless transportation services through the improvement of transportation hub functions, thereby creating an enabling environment that encourages behavioral change for people to choose public transportation.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:31:47+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Improve infrastructure",
+      "instrument": "Intermodality measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "37"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 76
+   },
+   "measure_name": "Promotion of the use of bicycles",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:32:05+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "in order to promote bicycle use, the Government will promote activities to support the formulation of the Bicycle Use Promotion Plans by local governments, the development of bicycle traffic space networks, the improvement of bicycle parking lots, and the use of bicycle sharing in coordination with safety measures, thereby contributing to the reduction of CO2 emissions.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:32:05+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Promote active mobility",
+      "instrument": "Cycling measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "58"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:32:05+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Education and behavioral change",
+      "instrument": "General education and behavior change",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "54"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "the Government will promote the development of spaces and environments that are safe, comfortable, and attractive for people to travel on foot or by bicycle, thereby increasing the percentage of travel by foot or bicycle and reducing CO2 emissions from travel",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:32:05+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Promote active mobility",
+      "instrument": "General active mobility",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "58"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 77
+   },
+   "measure_name": "Decarbonization of the railways",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:32:40+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "With regards to long-distance transportation methods such as railways, ships and aviation, the Government will facilitate the introduction of energy-efficient vehicles through weight reduction and high insulation, the operational efficiency using IoT technology and satellites and CO2 emission reductions at related facilities.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:32:40+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "46"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the transport sector, decarbonization will be promoted through the expanded introduction of EVs and fuel cell vehicles (FCVs), along with the use of synthetic fuels that utilize CO2.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:32:40+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:32:40+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 78
+   },
+   "measure_name": "Decarbonization of the shipping sector",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:33:04+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "the Government will promote […] the improvement of ship operation, utilizing innovative energy-saving technologies and digital technologies, including LNG-fueled ships and ships with hydrogen fuel systems or battery propulsion systems.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:04+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "LPG/CNG/LNG support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "43"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government aims to decarbonize coastal shipping with the use of alternative fuels, fuel cell ships and vessels with innovative energy efficient technologies",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:04+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General alternative fuels measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "46"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "accelerated promotion of energy saving ships",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:04+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "Ship efficiency improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 79
+   },
+   "measure_name": "Decarbonization of the aviation sector",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:33:20+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "promotion of the introduction of sustainable aviation fuel (SAF),",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:20+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General alternative fuels measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "44"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "reduction of CO2 emissions from airport facilities and vehicles. At the same time, the\nGovernment will study and initiate measures to turn airports into renewable\nenergy hubs and promote public-private partnerships",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:20+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in aviation",
+      "instrument": "General aviation improvements",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "44"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "energy consumption efficiency improvement of aviation",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:20+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in aviation",
+      "instrument": "General aviation improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 80
+   },
+   "measure_name": "Improvement of efficiency of truck transportation",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:33:53+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": ", it is a challenge to improve the efficiency in freight transportation and to shift to the mode of transportation with a lower CO2 emission intensity.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:33:53+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:33:53+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Optimization of truck transport",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:33:53+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "General freight efficiency improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 81
+   },
+   "measure_name": "Promotion of joint transportation and delivery",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:34:17+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will also take initiatives to reduce CO2 emissions by encouraging cooperation between shippers and logistics companies carrying out deliveries, to improve efficiencies in transportation and loading.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:34:17+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Improving load",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "47"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:34:17+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Improving load",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "further promotion of modal shifts to shipping and rail.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:34:17+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 82
+   },
+   "measure_name": "Promotion of joint transportation and delivery_2",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:34:30+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will aim to reduce CO2 emissions in and streamline logistics by utilizing new technologies such as drones, together with platforms for sharing and setting information among operators.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:34:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "General freight efficiency improvements",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "47"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will also take initiatives to reduce CO2 emissions by encouraging cooperation between shippers and logistics companies carrying out deliveries, to improve efficiencies in transportation and loading.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:34:30+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:34:30+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 83
+   },
+   "measure_name": "Promotion of a modal shift to marine transportation",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:34:47+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "further promotion of modal shifts to shipping and rail.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:34:47+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "39"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government aims to decarbonize coastal shipping with the use of alternative fuels, fuel cell ships and vessels with innovative energy efficient technologies",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:34:47+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Logistics revolution: modal shift from automobile transportation to coastal shipping or rail transportation",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:34:47+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "47"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 84
+   },
+   "measure_name": "Promotion of a modal shift to rail freight transportation",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:35:21+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": ", it is a challenge to improve the efficiency in freight transportation and to shift to the mode of transportation with a lower CO2 emission intensity.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:35:21+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "General freight efficiency improvements",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "37"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "further promotion of modal shifts to shipping and rail.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:35:21+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.1",
+      "page": "39"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In order to make it easier to transport without private vehicles the shift to public transportation of low CO2 emissions, such as railways and buses, and further use of bicycles will be promoted through initiatives such as commuting traffic management by the operators and public awareness activities.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:35:21+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 85
+   },
+   "measure_name": "Promotion of decarbonization of logistics facilities",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:36:04+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will also take initiatives to reduce CO2 emissions by encouraging cooperation between shippers and logistics companies carrying out deliveries, to improve efficiencies in transportation and loading.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:04+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will aim to reduce CO2 emissions in and streamline logistics by utilizing new technologies such as drones, together with platforms for sharing and setting information among operators.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:04+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the industrial, commercial, residential, and transport sectors, in addition to improving energy consumption efficiency by thorough energy efficiency measures, it is necessary to promote electrification in areas where electrification by decarbonized power sources is possible.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:04+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 86
+   },
+   "measure_name": "Reduction of the distance of land transportation of cargo through optimal selection of ports and harbors",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:36:27+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Reduction of land transport distance by selecting nearest port",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:36:27+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Transport demand management",
+      "instrument": "Transport demand management measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Optimization of truck transport",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:27+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Logistics revolution: modal shift from automobile transportation to coastal shipping or rail transportation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:27+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 87
+   },
+   "measure_name": "Comprehensive decarbonization of ports and harbors",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:36:55+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "comprehensive low-carbonization at ports",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:36:55+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "Port infrastructure improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will promote the CNP initiative through upgrading port functions, taking account of decarbonization, such as stopping idling of ships by introducing onshore power supply to ships at anchor, introducing independent hydrogen power sources, promoting the use of hydrogen fuel for cargo handling machinery as well as large vehicles entering and leaving ports, and establishing\ndigital logistics systems such as Cyber Port and AI terminals which support human workforces",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:55+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government aims to decarbonize coastal shipping with the use of alternative fuels, fuel cell ships and vessels with innovative energy efficient technologies",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:36:55+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 88
+   },
+   "measure_name": "Comprehensive decarbonization of ports and harbors_2",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:37:30+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "comprehensive low-carbonization at ports",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:37:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "Port infrastructure improvements",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "The Government will promote the CNP initiative through upgrading port functions, taking account of decarbonization, such as stopping idling of ships by introducing onshore power supply to ships at anchor, introducing independent hydrogen power sources, promoting the use of hydrogen fuel for cargo handling machinery as well as large vehicles entering and leaving ports, and establishing\ndigital logistics systems such as Cyber Port and AI terminals which support human workforces",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:37:30+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "expanding hydrogen supply and upgrading port functions in line with decarbonization",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:37:30+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 89
+   },
+   "measure_name": "Utilization of the Special Zones for Structural Reform system related to global warming countermeasures",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:37:58+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Utilization of the special zones system for structural reform for global warming measures",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:37:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Enhance comprehensive transport planning",
+      "instrument": "General transport and land use planning",
+      "doc_type": "NDC",
+      "version": "NDC 2.0",
+      "page": "18"
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Utilization of ‘special zones system’ for structural reform of global warming measures",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:37:58+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Transport demand management",
+      "instrument": "Car access restriction and low emission zones",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "comprehensive low-carbonization at ports",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:37:58+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 100
+   },
+   "measure_name": "Promotion of urban greening",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:38:08+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of public transport",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:08+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Improvement of fuel efficiency, promotion of next-generation automobiles, and other measures in transport sector (e.g. traffic flow improvement)",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:08+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of inter-ministry collaborative measures following roadmap of global warming measures, etc.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:08+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 110
+   },
+   "measure_name": "Decarbonization initiatives in national parks",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:38:24+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "it is necessary to decarbonize, and further promote, the use of public transportation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:24+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the transport sector, decarbonization will be promoted through the expanded introduction of EVs and fuel cell vehicles (FCVs), along with the use of synthetic fuels that utilize CO2.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:24+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "In the industrial, commercial, residential, and transport sectors, in addition to improving energy consumption efficiency by thorough energy efficiency measures, it is necessary to promote electrification in areas where electrification by decarbonized power sources is possible.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:24+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Japan",
+    "doc_type": "BTR1",
+    "row": 117
+   },
+   "measure_name": "Transition to a decarbonized lifestyle_4",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:38:33+00:00",
+   "candidates": [
+    {
+     "quote_country": "Japan",
+     "quote": "Making vehicle transport business more eco-friendly by eco-driving and promotion of collective shipments",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "Promotion of automatic driving, eco -driving and car sharing",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Japan",
+     "quote": "it is necessary to decarbonize, and further promote, the use of public transportation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:38:33+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 36
+   },
+   "measure_name": "Promotion of Eco-friendly Vehicle Distribution",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:39:10+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Promote eco-friendly vehicles and improve\naverage fuel efficiency",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:39:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "51"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "We are providing eco-friendly vehicle subsidies for different type of vehicles ranging from passenger cars, to buses, trucks, and two-wheelers.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:39:10+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Promote eco-friendly vehicles and improve average fuel efficiency",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:39:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "General vehicle improvement measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "51"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 37
+   },
+   "measure_name": "Reduction of Private Vehicle Kilometers Traveled (VKT)",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:39:32+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "it will reduce conventional vehicle-kilometers traveled by promoting the use of public transport",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:39:32+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "General public transport improvement",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "3"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Create incentives, including tax reductions, for electric and hybrid vehicles",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:39:32+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Promote eco-friendly vehicles and improve average fuel efficiency",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:39:32+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 38
+   },
+   "measure_name": "Intelligent Transport System (ITS) Infrastructure",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:39:56+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "optimization of car operation and reduced energy consumption within existing road system could be achieved with the development of a Cooperative Intelligent Transport System) and commercial deployment of autonomous vehicles (AVs). Korea has already put in place the advanced intelligent transport system that offers users real-time information on road traffic demands and accidents. The system is closely connected to individual car navigation systems, which help drivers find optimal routes to maximize vehicle operational efficiency.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:39:56+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Digital solutions",
+      "instrument": "Intelligent transport systems",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "78"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "iii) build systems for traffic demand management and intelligent transportation;",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:39:56+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Transport demand management",
+      "instrument": "Transport demand management measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "9"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Policies for traffic demand management and optimized car operation are expected to improve energy efficiency, which will contribute to achieving the transportation sector’s vision by 2050",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:39:56+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 39
+   },
+   "measure_name": "Modal Shift for Freight Transportation (Road→Rail)",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:40:13+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "v) promote the modal shift from road to rail or shipping, the low-carbon modes of transportation",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:13+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "9"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "modal shift of freight from road to low-carbon alternatives such as rail and shipping is necessary to solve this problem.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:13+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "78"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "On the freight system, we are promoting a modal shift from road to lower emissions alternatives such as railway and marine transport.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:13+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "42"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 40
+   },
+   "measure_name": "Modal Shift for Freight Transportation (Road→Shipping)",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:40:30+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "modal shift of freight from road to low-carbon alternatives such as rail and shipping is necessary to solve this problem.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "78"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "v) promote the modal shift from road to rail or shipping, the low-carbon modes of transportation",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "9"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "On the freight system, we are promoting a modal shift from road to lower emissions alternatives such as railway and marine transport.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:40:30+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "42"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 41
+   },
+   "measure_name": "Vehicle GHG Emission and Fuel Efficiency Standards",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:41:02+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "introducing low-carbon standards for fuel efficiency and emissions produced from automobiles",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:41:02+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General alternative fuels measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Strengthen the average emission standard from 140g/km in 2015 to 97g/km in 2020",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:41:02+00:00",
+     "note": null,
+     "classification": {
+      "category": "Energy efficiency",
+      "purpose": "Promote vehicle improvements",
+      "instrument": "Vehicle efficiency standards",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Emissions regulation is also an essential strategy to make carmakers increase their fuel efficiency of internal combustion vehicles while selling more eco-friendly cars. Currently emissions regulation is only applied to passenger cars, vans and trucks, but medium- and heavy-duty vehicles will also be subject to emissions regulation in the coming years",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:41:02+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 42
+   },
+   "measure_name": "Early Scrapping and Operation Restrictions of Old Diesel Vehicles",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:41:26+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Emissions regulation is also an essential strategy to make carmakers increase their fuel efficiency of internal combustion vehicles while selling more eco-friendly cars. Currently emissions regulation is only applied to passenger cars, vans and trucks, but medium- and heavy-duty vehicles will also be subject to emissions regulation in the coming years",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:41:26+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "introducing low-carbon standards for fuel efficiency and emissions produced from automobiles",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:41:26+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Policies for traffic demand management and optimized car operation are expected to improve energy efficiency, which will contribute to achieving the transportation sector’s vision by 2050",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:41:26+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 43
+   },
+   "measure_name": "Increasing Mandatory Biodiesel Blend Ratio",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:41:48+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Mix biofuels for road transportation; the mandatory biodiesel content has been raised from 0.5% in 2007 to current 3%.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:41:48+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "42, 51"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Korea introduced a requirement of renewable fuel (biodiesel) content in transportation fuel (diesel) at a certain rate. Produced mainly from waste cooking oil, biodiesel is a green alternative fuel that contributes to preventing environmental pollution as well as reducing GHG emissions.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:41:48+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Biofuels support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "42"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Korea adopted the Renewable Fuel Standards (RFS) for transportation fuels in 2015. The standards require a certain level of renewable energy sources to be mixed in transportation fuels, e.g. using 3% or more biodiesels for passenger vehicle diesels.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:41:48+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "General renewable energy support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "77"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 44
+   },
+   "measure_name": "Railroad Network Extension",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:42:12+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "while further cutting GHG emissions by improving energy efficiency in railways and aviation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:42:12+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Expand infrastructure for environmentally friendly public transport",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:42:12+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "On the freight system, we are promoting a modal shift from road to lower emissions alternatives such as railway and marine transport.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:42:12+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 45
+   },
+   "measure_name": "Improvement of Aircraft Operation Efficiency",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:42:39+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "In the shipping and aviation sectors, emission reduction efforts will be focused on distributing eco-friendly ships and enhancing the operational efficiency of aircraf",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:42:39+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in aviation",
+      "instrument": "General aviation improvements",
+      "doc_type": "NDC",
+      "version": "NDC 2.1",
+      "page": "3"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "increasing the use of biofuel- and LNG-powered ships and improving efficiency through economic operation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:42:39+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "while further cutting GHG emissions by improving energy efficiency in railways and aviation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:42:39+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 46
+   },
+   "measure_name": "Eco-friendly Ships",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:42:50+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "expanding eco-friendly ships fueled by LNG",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:42:50+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "LPG/CNG/LNG support measures",
+      "doc_type": "NDC",
+      "version": "NDC 2.0",
+      "page": "12"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "expanding the deployment of eco-friendly ships",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:42:50+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "Ship efficiency improvements",
+      "doc_type": "NDC",
+      "version": "NDC 3.0",
+      "page": "3"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "increasing the use of biofuel- and LNG-powered ships and improving efficiency through economic operation.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:42:50+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "LPG/CNG/LNG support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "77"
+     }
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 47
+   },
+   "measure_name": "Alternative Maritime Power (AMP) Supply",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:43:10+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Short-term mitigation strategies include expanding Alternative Maritime Power (AMP),",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:43:10+00:00",
+     "note": null,
+     "classification": {
+      "category": "Aviation and maritime",
+      "purpose": "Promote improvements in shipping",
+      "instrument": "General shipping improvement",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "77"
+     }
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "expanding shore-side electricity in the marine transport.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:10+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "increasing the use of biofuel- and LNG-powered ships and improving efficiency through economic operation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:10+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 54
+   },
+   "measure_name": "Replacement of Aging Fishing Vessels",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:43:22+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "increasing the use of biofuel- and LNG-powered ships and improving efficiency through economic operation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:22+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "expanding the deployment of eco-friendly ships",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:22+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "expanding eco-friendly ships fueled by LNG",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:22+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 63
+   },
+   "measure_name": "Electric Vehicle Battery Recycling",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:43:33+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "we are intensively investing in technology innovations in green vehicle production while coming up with various incentive programs to boost domestic demands for eco-friendly vehicles.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "Promote eco-friendly vehicles and improve average fuel efficiency",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:33+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "We are providing eco-friendly vehicle subsidies for different type of vehicles ranging from passenger cars, to buses, trucks, and two-wheelers.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:33+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "Republic of Korea",
+    "doc_type": "BTR1",
+    "row": 80
+   },
+   "measure_name": "Expansion of Hydrogen Demand and Utilization",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:43:51+00:00",
+   "candidates": [
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "increasing the use of biofuel- and LNG-powered ships and improving efficiency through economic operation.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:51+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "while further cutting GHG emissions by improving energy efficiency in railways and aviation",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:51+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "Republic of Korea",
+     "quote": "850,000 hydrogen vehicles by 2030 with a view to scaling up the deployment of zero-emission vehicles",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:43:51+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 15
+   },
+   "measure_name": "Hydrogen Commercialisation Strategy",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:45:11+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "The Hydrogen South Africa (HySA) Research Programme, that aims to make South Africa a global player in fuel cell technology, through prototyping, demonstration and commercialisation of fuel cell technologies",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:45:11+00:00",
+     "note": null,
+     "classification": {
+      "category": "Alternative fuels",
+      "purpose": "Promote alternative fuels",
+      "instrument": "Hydrogen support measures",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "55"
+     }
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:45:11+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "The long-term decarbonization of the South African economy will, in the 2020s, focus primarily on the electricity sector; in the 2030s, a deeper transition will take place in the electricity sector, coupled with a transition in the transport sector towards low emission vehicles",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:45:11+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 16
+   },
+   "measure_name": "Just Energy Transition Implementation Plan (JET-IP) 2023–2027",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:45:52+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "The long-term decarbonization of the South African economy will, in the 2020s, focus primarily on the electricity sector; in the 2030s, a deeper transition will take place in the electricity sector, coupled with a transition in the transport sector towards low emission vehicles",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:45:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:45:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Roll-out the provision of energy and activity data from the transport sector\nDeveloping robust data on the long-term implications of implementing mitigation policies and measures across the sectors, where such information does not exist. Notable here are the transport, waste and AFOLU sectors",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:45:52+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 24
+   },
+   "measure_name": "Natural Gas Fuel Switch Programmes",
+   "outcome": "btr_only",
+   "by": "NM",
+   "at": "2026-11-25T09:46:52+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "The continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles. Baseline studies on the adoption of more stringent fuel standards will help to provide a platform for introducing cleaner fuel standards",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:46:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:46:52+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "The road-to-rail shift will be supported by the implementation of Transnet's Market Demand Strategy. The Market Demand Strategy aims to create a more balanced and appropriate market between road and rail freight transport, thereby reducing overloading of the road network and road infrastructure deterioration and contributing to a reduction in GHGs associated with rail transport",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:46:52+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 27
+   },
+   "measure_name": "Bus Rapid Transport (BRT) System",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:47:20+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "Since then, the successful implementation of the bus rapid transport (BRT) system in Johannesburg has led to it being adapted and implemented in other major South African cities, with further roll-outs being planned.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:47:20+00:00",
+     "note": null,
+     "classification": {
+      "category": "Mode shift and demand management",
+      "purpose": "Public transport improvement",
+      "instrument": "BRT",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "30"
+     }
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "mode shifting and the enhanced provision of safe and affordable public transport.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:47:20+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:47:20+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 28
+   },
+   "measure_name": "Transnet Road-to-Rail Programme",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:47:46+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "The road-to-rail shift will be supported by the implementation of Transnet's Market Demand Strategy. The Market Demand Strategy aims to create a more balanced and appropriate market between road and rail freight transport, thereby reducing overloading of the road network and road infrastructure deterioration and contributing to a reduction in GHGs associated with rail transport",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:47:46+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "33"
+     }
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Facilitating a shift of freight from road to rail. This is in recognition that freight transport was previously moved off rail onto road as a result of constraints in the country's rail service, with road-based freight transport currently accounting for around 75% of total freight moved.",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:47:46+00:00",
+     "note": null,
+     "classification": {
+      "category": "Transport system improvements",
+      "purpose": "Freight efficiency improvements",
+      "instrument": "Freight transport shifting to rail or inland waterways",
+      "doc_type": "LTS",
+      "version": "LTS 1.0",
+      "page": "33"
+     }
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:47:46+00:00",
+     "note": null,
+     "classification": null
+    }
+   ]
+  },
+  {
+   "measure": {
+    "country": "South Africa",
+    "doc_type": "BTR1",
+    "row": 29
+   },
+   "measure_name": "Electric Vehicles",
+   "outcome": "matched",
+   "by": "NM",
+   "at": "2026-11-25T09:48:15+00:00",
+   "candidates": [
+    {
+     "quote_country": "South Africa",
+     "quote": "Promotion of cleaner mobility: Emissions from energy supply in the transport sector are addressed through a number of policy documents. The 2007 Public Transport Strategy sets out an action plan for accelerated modal shifts and for the development of integrated rapid public transport networks. \nIn 2018 the Green Transport Strategy (GTS) to 2050 was launched. The GTS provides the strategic direction for the transport sector regarding the reduction of GHG emissions, the contribution of transport to the green economy and the promotion of sustainable mobility. The Strategy aims to support reductions in the contribution of the transport sector to national greenhouse gas emissions through interventions that include local electric vehicle and battery production and roll out of solar powered charging stations; continued use of fuel economy norms and standards for fuel efficiency and GHG emissions of vehicles; and facilitating a shift of freight from road to rail. In September 2010 a CO2 tax was introduced on the selling price of new motor vehicles that exceed a certain emissions limit.",
+     "verdict": "rejected",
+     "by": "NM",
+     "at": "2026-11-25T09:48:15+00:00",
+     "note": null,
+     "classification": null
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "a range of green transport measures including electric and hybrid vehicles",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:48:15+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 2.0",
+      "page": "29"
+     }
+    },
+    {
+     "quote_country": "South Africa",
+     "quote": "Integrate electric vehicles and target 20% hybrid-electric vehicles by 2030",
+     "verdict": "confirmed",
+     "by": "NM",
+     "at": "2026-11-25T09:48:15+00:00",
+     "note": null,
+     "classification": {
+      "category": "Electrification",
+      "purpose": "Promote electric mobility",
+      "instrument": "General e-mobility measures",
+      "doc_type": "NDC",
+      "version": "NDC 1.0",
+      "page": null
+     }
+    }
+   ]
+  }
+ ],
+ "edits": []
+}
